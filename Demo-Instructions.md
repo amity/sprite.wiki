@@ -41,6 +41,7 @@ Let's say we also want to make the light blink faster, say, **changing the delay
 
 4. When you are ready to test your code, first, hit the "Verify" button with the check mark in the upper left. This will _compile_ your code -- basically, turn it from words into something the computer can read. In doing so, it will make sure that you don't have any syntax errors and your code will run.
 
+# TODO: If it doesn't verify
 [[https://github.com/NateNeumann/sprite/img/blink-verify.png|alt=blink-verify]]
 
 
