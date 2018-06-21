@@ -62,16 +62,3 @@ Now you're ready to program on the Sprite! Feel free to pursue your own projects
 
 
 
-
-
-4. To make sure our code compiles without any errors, click the "Verify" button (the round check mark button at the upper left of the Energia window).
-
-    ![Verify](https://s3.amazonaws.com/KickSat/GitHub+Wiki+Pictures/HowTo_Verify.png)
-
-5. Now we're ready to load our code onto the Sprite. Click the "Upload" button (located to the right of the "Verify" button).
-
-    ![Upload](https://s3.amazonaws.com/KickSat/GitHub+Wiki+Pictures/HowTo_Upload.png)
-
-6. After a few seconds, you should see the green LED on the Sprite illuminate, then turn on and off once per second.
-
-    ![Blink](https://s3.amazonaws.com/KickSat/GitHub+Wiki+Pictures/HowTo_Blink.jpg)
