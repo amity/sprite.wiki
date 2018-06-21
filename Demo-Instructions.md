@@ -15,7 +15,7 @@ To program the Sprite, we'll use Energia, a program adapted from the [Arduino](w
 Follow the installer instructions for the LaunchPad drivers, which will allow you to program for the Sprite, and then unzip the Energia folder, and double click on "energia.exe" icon to run Energia.
 
 Once you have Energia open, make sure the correct microcontroller is selected. Click Tools->Board and make sure "Launchpad w/ cc430f5137" is selected.
-[[https://github.com/NateNeumann/sprite/img/select-board.png|alt=select-board]]
+[[https://raw.githubusercontent.com/NateNeumann/sprite/master/img/blink-code.png|alt=select-board]]
 
 Now, you can plug the Sprite onto the LaunchPad, and connect the LaunchPad to your computer via USB.
 
