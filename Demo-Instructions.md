@@ -26,10 +26,10 @@ Now, you can plug the Sprite onto the LaunchPad, and connect the LaunchPad to yo
 To start, let's take a look at a sample function built into Energia. 
 
 1. Click the "Open" button with the up-arrow at the top of the Energia window. Mouse over "1. Basics", and then select the "Blink" demo.
-[[https://github.com/NateNeumann/sprite/img/open-blink.png|alt=open-blink]]
+[[https://raw.githubusercontent.com/NateNeumann/sprite/master/img/open-blink.png|alt=open-blink]]
 
 2. The "Blink" demo has two functions already programmed: "setup" and "loop". Both are "void", meaning they don't return any values. All Arduino/Energia programs have these two functions -- the function "setup" runs exactly once when the microprocessor is switched on, after which the function "loop" will repeat endlessly until it the microprocessor is turned off. 
-[[https://github.com/NateNeumann/sprite/img/blink-code.png|alt=blink-code]]
+[[https://raw.githubusercontent.com/NateNeumann/sprite/master/img/blink-code.png|alt=blink-code]]
 
 3. This program is written with several Arduino-specific functions, so don't worry if they don't look familiar.
 Stepping through the code, you'll see that it first sets up Pin 14 on the Sprite board to receive output. Then, in the loop function, it sets Pin 14 to high output and low output, delaying for 1000 milliseconds in between. 
@@ -42,7 +42,7 @@ Let's say we also want to make the light blink faster, say, **changing the delay
 4. When you are ready to test your code, first, hit the "Verify" button with the check mark in the upper left. This will _compile_ your code -- basically, turn it from words into something the computer can read. In doing so, it will make sure that you don't have any syntax errors and your code will run.
 
 # TODO: If it doesn't verify
-[[https://github.com/NateNeumann/sprite/img/blink-verify.png|alt=blink-verify]]
+[[https://raw.githubusercontent.com/NateNeumann/sprite/master/img/blink-verify.png|alt=blink-verify]]
 
 
 5. Now you're ready to run your code on the Sprite! Make sure that your Sprite is plugged into the programmer, and that the programmer is connected to your computer via USB. Then, click the "Upload" button with the right-pointing arrow on it! You'll see the process at the bottom of Energia, and then after a few moments, you should see the LED start blinking on your Sprite!
