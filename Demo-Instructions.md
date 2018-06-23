@@ -2,7 +2,7 @@
 
 The Sprite is basically a self-contained computer, which we will connect to and program using a base called the [LaunchPad](https://en.wikipedia.org/wiki/TI_MSP430#MSP430_Launchpad). 
 
-To program the Sprite, we'll use a version of [Energia](http://energia.nu/faqs/), a program adapted from the [Arduino](https://en.wikipedia.org/wiki/Arduino) [development environment](https://en.wikipedia.org/wiki/Integrated_development_environment)energia. NOTE: workshop participants may have access to computers where setup has been completed by the facilitators. All others should follow these instructions.
+To program the Sprite, we'll use a version of [Energia](http://energia.nu/faqs/), a program adapted from the [Arduino](https://en.wikipedia.org/wiki/Arduino) [development environment](https://en.wikipedia.org/wiki/Integrated_development_environment). NOTE: workshop participants may have access to computers where setup has been completed by the facilitators. All others should follow these instructions.
 
 **Windows:**
 * [Download the LaunchPad drivers for Windows](https://github.com/energia/Energia/raw/gh-pages/files/EZ430-UART.zip)
@@ -46,7 +46,8 @@ Let's say we also want to make the light blink faster, say, **changing the delay
 
 4. When you are ready to test your code, first, hit the "Verify" button with the check mark in the upper left. This will _compile_ your code -- basically, turn it from the text you see in the editing panel into instructions the microprocessor can execute. In doing so, it will make sure that you don't have any syntax errors and your code will run.
 
-But what if it doesn't verify? You'll see some messages from Energia that can be unclear. But it will most likely tell you which lines were a problem. Did you accidentally erase a parenthesis? Do the lines with commands all have semicolons at the end? When you changed a number, did you change it into another number? How about the Energia commands like digitalWrite -- did you accidentally add or delete a character? 
+But what if it doesn't verify? You'll see some messages from Energia that can be unclear. But it will most likely tell you which lines were a problem. Did you accidentally erase a parenthesis? Do the lines with commands all have semicolons at the end? When you changed a number, did you change it into another properly-formatted number? How about the Energia commands like digitalWrite -- did you accidentally add or delete a character? Note that the text on a line after "//" is not actually anything Energia reads; did you accidentally delete one or both of the slashes, or break the comment into two lines with the second one not starting with "//"? Programming tools can be very picky about these kinds of things.
+
 [[https://raw.githubusercontent.com/NateNeumann/sprite/master/img/blink-verify.png|alt=blink-verify]]
 
 
@@ -54,13 +55,43 @@ But what if it doesn't verify? You'll see some messages from Energia that can be
 
 # TODO: INSERT PHOTO HERE
 
-## Your Next Program!
-Now you're ready to program on the Sprite! Feel free to pursue your own projects, or try our Coding Challenge below.
+## Your Next Program: Make it say "Hello, World!"
+
+"Hello, World!" is an idea recognized by coders all around the world. [It usually refers to the first program anybody writes in learning a new programming language](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program). Making a program "say something" is usually the simplest program you can write, to see anything working at all. We started with blinkng an LED only because it's even simpler.
+
+You can make the Sprite do more than blink: it can write messages to you. This feature can be very useful in debugging a program. It allows you to put a kind of "magnifying glass" over a small portion of your code, to see things from the point of view of the computer when it's executing the instructions in that code-portion.
+
+Find the magnifying glass in Energia. It's toward the upper right of Energia's window, in the tool bar. Hovering the mouse pointer over it, it should say something like "Serial Monitor". Click on that. You should see a new window pop up.
+
+Now click on the "New File" icon (a dog-eared page icon toward the left of the tool bar.) Type in the following code:
+
+
+```
+
+void setup()
+{
+    serialBegin (9600);    // set the speed of output
+
+    Serial.println ("Hello, World!");
+}
+
+void loop()
+{
+   // do nothing
+}
+
+```
+
+Verify the code as before, and then load it on the Sprite to run it as you did before. See the output on the Serial Monitor?
+
+You might try moving the "Hello, World!" println command into the loop, and running again. Is that scrolling too fast for you. Well, from the blink demo, you already know how to add a delay.
+
+Now you've learned a lot about how to program on the Sprite! Feel free to pursue your own projects, or try our Coding Challenge below.
 
 
 ### Coding Challenge: Accelerometer-Based LED
 
-
+[TBD]
 
 
 
