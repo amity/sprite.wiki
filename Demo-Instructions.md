@@ -1,8 +1,8 @@
 ## Setup
 
-The Sprite is basically a self-contained computer, which we will connect to and program using a base called the LaunchPad. 
+The Sprite is basically a self-contained computer, which we will connect to and program using a base called the [LaunchPad](https://en.wikipedia.org/wiki/TI_MSP430#MSP430_Launchpad). 
 
-To program the Sprite, we'll use Energia, a program adapted from the [Arduino](www.arduino.cc) development environment. NOTE: workshop participants may have access to computers where setup has been completed by the facilitators. All others should follow these instructions.
+To program the Sprite, we'll use a version of [Energia](http://energia.nu/faqs/), a program adapted from the [Arduino](https://en.wikipedia.org/wiki/Arduino) [development environment](https://en.wikipedia.org/wiki/Integrated_development_environment)energia. NOTE: workshop participants may have access to computers where setup has been completed by the facilitators. All others should follow these instructions.
 
 **Windows:**
 * [Download the LaunchPad drivers for Windows](https://github.com/energia/Energia/raw/gh-pages/files/EZ430-UART.zip)
@@ -14,7 +14,7 @@ To program the Sprite, we'll use Energia, a program adapted from the [Arduino](w
 
 Follow the installer instructions for the LaunchPad drivers, which will allow you to program for the Sprite. Windows users may need help from the workshop facilitators to determine whether the 32-bit (DPinstall.exe) or 64-bit (DPinstall64.exe) installer should be used.
 
-Plug the Sprite onto the LaunchPad (if it hasn't already been prepared by workshop facilitators), and connect the LaunchPad to your computer via USB. You'll probably see some indication that your computer is loading up the driver you installed above.
+Plug the Sprite onto the board labeled KickSat on top of the LaunchPad board (if it hasn't already been prepared by workshop facilitators), and connect the LaunchPad to your computer via USB. You'll probably see some indication that your computer is loading up the driver you installed above.
 
 Now unzip the Energia folder, and double click on "energia.exe" icon to run Energia.
 
