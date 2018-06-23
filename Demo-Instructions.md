@@ -89,10 +89,23 @@ You might try moving the "Hello, World!" println command into the loop, and runn
 Now you've learned a lot about how to program on the Sprite! Feel free to pursue your own projects, or try our Coding Challenge below.
 
 
-### Coding Challenge: Accelerometer-Based LED
+### Coding Challenge: Accelerometer-Based LED Blinking
 
-[TBD]
+Let's do something a little more fun: let's make the Sprite's LED blink rate vary according to how it's being moved and handled. But how would the Sprite know it was being moved?
 
+There are instruments on the Sprite board, small as it it, that can tell a Sprite program something about how the Sprite is being moved. There's a magnetometer, for example. Maybe you could get a compass reading.
+
+But there is also a "gyro". It doesn't actually spin, though. Down inside the "gyro" chip there are tiny plank-like elements that bend very slightly in response to the accelerations caused when the Sprite is being pushed in one way or another. Such bending can be turned into electrical signals. [Piezoelectric](https://en.wikipedia.org/wiki/Piezoelectricity) effects make this signaling possible even at very small scales. At a scale close to cellular scale, piezoelectricity in bones is what actually stimulates bone growth and repair, which is why exercise is important for maintaining bone mass as we get older. 
+
+Could we use the Sprite's"gyro" chip to make the Sprite flash an LED differently when it felt it was being moved?
+
+Take a look at the [GyroDemo code](https://github.com/NateNeumann/sprite/blob/master/Test_Code/GyroDemo/GyroDemo.ino). It looks pretty intimidating. What are all those numbers in that table at the beginning? They relate to radio transmissions of gyro signals. We don't really need them. And this is often how we can learn from other people's code: get rid of what's not interesting for the problem we want to solve, and cut the code down to size.
+
+Copy that code and just delete the tables of numbers. Also delete anything that seems obviously related to radio transmission. You can also get rid of everything after "float wz ..." because that's just for formatting a radio message.
+
+What's left after getting rid of radio-signal code will be code that writes to the Serial Monitor we saw in the Hello World exercise. It just writes three numbers -- the Sprite's sense of acceleration along three axes, x, y and z (relative to itself, not the world.) These numbers may be "noisy" -- a little random, or systematically wrong in a small way. They won't be precise. But we don't need them to be perfect. We're interested in changes of orders of magnitude in these readings: like when the Sprite gets shaken, or dropped.
+
+Verify this reduced version of the GyrdoDemo code and load it onto the Sprite. Watch it run. Pick the Sprite up and shake it around a little bit -- while still leaving it connected by the USB cable, of course. What happens to the numbers scrolling by? How might you use one or more of those numbers to change the blink rate of the Sprite's LED? Go back to the blink demo code we started with, and just paste the blink-related code into this program, putting lines in what seem to be the right places (in both setup() and in loop().) Think about what's harder: to make it blink faster when moved, or slower when moved? Try different ideas.
 
 
 
