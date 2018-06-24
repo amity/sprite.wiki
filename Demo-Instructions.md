@@ -49,20 +49,17 @@ Now click on the "New File" icon (a dog-eared page icon toward the left of the t
 void setup()
 {
     serialBegin (9600);    // set the speed of output
-
-    Serial.println ("Hello, World!");
 }
 
 void loop()
 {
-   // do nothing
+    Serial.println ("Hello, World!");
 }
 
 ```
 
 Verify the code as before, and then load it on the Sprite to run it as you did before. See the output on the Serial Monitor?
-
-You might try moving the "Hello, World!" println command into the loop, and running again. Is that scrolling too fast for you. Well, from the blink demo, you already know how to add a delay.
+Is that scrolling too fast for you? Well, from the blink demo, you already know how to add a delay.
 
 Now you've learned a lot about how to program on the Sprite! Feel free to pursue your own projects, or try our Coding Challenge below.
 
