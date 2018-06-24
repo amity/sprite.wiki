@@ -2,7 +2,7 @@
 
 The Sprite is basically a self-contained computer, which we will connect to and program using a base called the [LaunchPad](https://en.wikipedia.org/wiki/TI_MSP430#MSP430_Launchpad). 
 
-For Setup instructions for Windows and Mac, please go to the "Setup" page in the Wiki.
+For Setup instructions for Windows and Mac, please go to the ["Setup" page](https://github.com/NateNeumann/sprite/wiki/Setup) in the Wiki.
 
 
 ## Getting Started
@@ -32,8 +32,6 @@ But what if it doesn't verify? You'll see some messages from Energia that can be
 
 
 5. Now you're ready to run your code on the Sprite! Make sure that your Sprite is plugged into the programmer, and that the programmer is connected to your computer via USB. You should see a green LED lit on the lowest of the three boards, the Launchpad. Then, click the "Upload" button with the right-pointing arrow on it! You'll see messages appearing in the bottom pane of Energia, and then after a few moments, you should see the LED start blinking on your Sprite!
-
-# TODO: INSERT PHOTO HERE
 
 ## Your Next Program: Make it say "Hello, World!"
 
