@@ -48,7 +48,7 @@ Now click on the "New File" icon (a dog-eared page icon toward the left of the t
 
 void setup()
 {
-    serialBegin (9600);    // set the speed of output
+    Serial.begin (9600);    // set the speed of output
 }
 
 void loop()
